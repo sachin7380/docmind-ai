@@ -1,0 +1,19 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: docmind-db
+    restart: always
+
+    environment:
+      POSTGRES_USER: docmind
+      POSTGRES_PASSWORD: docmind_password
+      POSTGRES_DB: docmind_db
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:

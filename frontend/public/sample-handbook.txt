@@ -1,0 +1,57 @@
+Brightpath Robotics - Employee Handbook (Sample Document)
+
+This is a fictional handbook created to demonstrate DocMind AI. Brightpath Robotics is not a real company.
+
+1. About Brightpath Robotics
+
+Brightpath Robotics designs warehouse robots that sort and move parcels. The company was founded in 2019 in Pune, India, and now has 240 employees across offices in Pune, Bengaluru and Singapore. The flagship product, the Brightpath Sorter S2, can sort up to 1,800 parcels per hour.
+
+2. Working Hours and Remote Work
+
+Core working hours are 11:00 to 16:00 local time, Monday to Friday. Outside core hours, employees may choose when they work, as long as they complete 40 hours per week.
+
+Employees may work remotely up to three days per week. Hardware engineers who need lab equipment are expected in the office at least four days per week. Fully remote arrangements require written approval from the employee's department head and are reviewed every six months.
+
+Brightpath provides a one-time home office allowance of INR 25,000 for new employees, which can be spent on a desk, chair, monitor or headset. Receipts must be submitted within 60 days of joining.
+
+3. Leave Policy
+
+New employees receive 18 days of paid annual leave per year. After three years of service, this increases to 22 days. Up to 5 unused days may be carried over into the next calendar year; any additional unused days expire on 31 March.
+
+Employees also receive 10 days of paid sick leave per year. A medical certificate is required for sick leave longer than 3 consecutive days.
+
+Parental leave is 26 weeks for the primary caregiver and 4 weeks for the secondary caregiver, both fully paid.
+
+Leave requests of more than 5 days must be submitted at least two weeks in advance through the HR portal, called PeopleDesk.
+
+4. Learning and Development
+
+Every employee has an annual learning budget of INR 60,000 for courses, certifications, books and conferences. Unused learning budget does not carry over. Employees may also take 3 paid learning days per year to attend training.
+
+Engineers can spend every second Friday afternoon on "Lab Fridays", a time set aside for experiments that are not tied to the product roadmap.
+
+5. Performance Reviews and Compensation
+
+Performance reviews happen twice a year, in April and October. Each review combines a self-assessment, feedback from two peers, and an assessment by the manager. Salary revisions are made once a year, effective from 1 April.
+
+Employees are eligible for an annual performance bonus of up to 15 percent of base salary, depending on individual and company performance.
+
+6. Equipment and Security
+
+Every employee receives a laptop on their first day. Engineers may choose between a 16-inch MacBook Pro and a Lenovo ThinkPad P1. Laptops are replaced every three years.
+
+Company data must only be stored on company-approved services. Multi-factor authentication is mandatory for all company accounts. Lost or stolen devices must be reported to the IT team at it-help@brightpath.example within 24 hours.
+
+7. Travel and Expenses
+
+Business travel must be approved by the employee's manager before booking. Economy class is used for flights under 6 hours; premium economy is allowed for longer flights. The daily meal allowance during travel is INR 2,500 within India and USD 60 abroad.
+
+Expense claims must be submitted through PeopleDesk within 30 days of the expense, with receipts attached.
+
+8. Probation and Notice Period
+
+New employees have a probation period of 3 months. During probation, the notice period is 2 weeks. After probation, the notice period is 60 days for all roles.
+
+9. Contacts
+
+Questions about this handbook can be sent to the People team at people@brightpath.example. The current Head of People is Anika Rao.
