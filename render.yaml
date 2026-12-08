@@ -5,7 +5,7 @@ services:
     name: docmind-ai-api
     runtime: python
     plan: free
-    region: singapore
+    region: ohio  # Gemini API does not serve Render's Singapore region
     rootDir: backend
     buildCommand: pip install -r requirements.txt
     # Apply any pending migrations, then start the API
