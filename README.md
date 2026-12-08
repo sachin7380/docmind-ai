@@ -4,7 +4,7 @@
 
 Upload a PDF, DOCX or TXT file. DocMind splits it into chunks, embeds them with Gemini, stores the vectors in PostgreSQL + pgvector, and answers questions using retrieval-augmented generation (RAG).
 
-**Live demo:** https://YOUR-APP.vercel.app · **API docs:** https://YOUR-API.onrender.com/docs
+**Live demo:** https://YOUR-APP.vercel.app · **API docs:** https://docmind-ai-api-pnzc.onrender.com/docs
 
 > The backend runs on a free tier that sleeps when idle, so the first request can take up to a minute.
 
